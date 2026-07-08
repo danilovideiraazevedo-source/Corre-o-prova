@@ -1,0 +1,40 @@
+body{
+    background-image: url("fundo.jpg");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+}
+#geral{
+    background-color: rgba(218, 179, 255, 0.850);
+    width: 500px;
+    height: 500px;
+    margin-top: 150px;
+    display: grid;
+    justify-content: center;
+    border: solid, rgba(255, 255, 255, 0.651), 5px;
+    border-radius: 8px;
+}
+#atender{
+    width: 400px;
+    height: 60px;
+    background: #EEAECA;
+    background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(242, 242, 242, 1) 0%, rgba(232, 232, 232, 1) 100%);
+    border-radius: 7px;
+    
+}
+button{
+    width: 400px;
+    height:60px;
+    border-radius: 7px;
+    background: #ffffff;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 1) 0%, rgba(141, 153, 144, 1) 50%, rgba(255, 255, 255, 1) 100%);
+    color: whitesmoke;
+    font-size: 14pt;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+h1{
+    margin-left: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 60px;
+    color: white;
+}
